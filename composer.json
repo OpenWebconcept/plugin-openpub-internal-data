@@ -11,18 +11,12 @@
   "type": "wordpress-plugin",
   "repositories": [
     {
-      "type": "vcs",
-      "url": "git@github.com:OpenWebconcept/plugin-openpub-base.git"
-    },
-    {
       "type": "composer",
       "url": "https://wpackagist.org"
     }
   ],
   "require": {
-    "php": "^7.0|^8.0",
-    "plugin/openpub-base": "^3.10",
-    "cmb2/cmb2": "^2.11"
+    "php": "^7.0|^8.0"
   },
   "require-dev": {
     "mockery/mockery": "^1.5",

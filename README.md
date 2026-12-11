@@ -2,6 +2,15 @@
 
 **This plugin is inspired by the [pdc-internal-products plugin](https://bitbucket.org/openwebconcept/plugin-pdc-internal-products)**
 
+## Requirements
+
+The following plugins must be installed and active:
+
+- [CMB2](https://wordpress.org/plugins/cmb2/)
+- [OpenPub Base](https://github.com/OpenWebconcept/plugin-openpub-base)
+
+Since version 3.0.0 Composer no longer installs CMB2 or OpenPub Base with this plugin, so the site has to require them itself.
+
 ## Core functionality
 
 The plugin adds private fields to openpub items and includes them with authenticated requests.
