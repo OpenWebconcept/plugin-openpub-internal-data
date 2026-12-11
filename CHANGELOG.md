@@ -1,5 +1,10 @@
 # Changelog
 
+## v3.0.0
+
+- Breaking: drop the `cmb2/cmb2` and `plugin/openpub-base` Composer requirements; sites must require CMB2 and OpenPub Base themselves
+- Chore: declare CMB2 and OpenPub Base in the `Requires Plugins` plugin header
+
 ## v2.2.0
 
 - Feat: declare REST API route args, reusing the ones OpenPub Base declares for the routes this plugin overrides
